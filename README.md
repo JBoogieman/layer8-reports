@@ -2,6 +2,10 @@
 
 ConfigMgr reports on how your Windows fleet treats the people using it: model generations, idle hardware, app usage, boot times, crashes and hardware health. A companion to [Layer8](https://github.com/JBoogieman/layer8).
 
+![Hardware lifecycle report: which models are going quiet, and what replaced them](docs/images/hardware-lifecycle.png)
+
+Seven reports, one script to install them: see [Install](#install).
+
 The reports run in your own ConfigMgr report server, next to Microsoft's. They respect each reader's security scopes the same way Microsoft's reports do. Each one says at its foot how current the hardware inventory behind it is: the newest, the median age, and how many devices haven't sent any.
 
 ## Reports
