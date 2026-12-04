@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question
+    url: https://github.com/JBoogieman/layer8/discussions/categories/q-a
+    about: Questions about the reports go in Layer8's Discussions, so everything is in one place.
+  - name: Report a security problem
+    url: https://github.com/JBoogieman/layer8-reports/security/advisories/new
+    about: Please report anything exploitable privately, not in a public issue.

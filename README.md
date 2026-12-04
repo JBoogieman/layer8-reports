@@ -161,6 +161,14 @@ To set it up:
 
 The site gets new boot data at each device's next hardware inventory, which Default Client Settings runs every 7 days.
 
+## Get help
+
+- **Question?** Ask in [Layer8's Discussions](https://github.com/JBoogieman/layer8/discussions/categories/q-a), so everything is in one place.
+- **A report is wrong or won't install?** [Open an issue here](https://github.com/JBoogieman/layer8-reports/issues/new). Include your ConfigMgr and SQL Server versions, and which report.
+- **Security problem?** [Report it privately](https://github.com/JBoogieman/layer8-reports/security/advisories/new), not in an issue.
+
+Like Layer8, this is a spare-time project: everything gets read, but there's no guaranteed response time.
+
 ## License
 
 [MIT](LICENSE)
