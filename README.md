@@ -2,6 +2,8 @@
 
 ConfigMgr reports on how your Windows fleet treats the people using it: model generations, idle hardware, app usage, boot times, crashes and hardware health. A companion to [Layer8](https://github.com/JBoogieman/layer8).
 
+> **These reports have moved into Layer8.** From Layer8 1.6.0 they ship as `Layer8-Reports-<version>.zip` on [Layer8's releases](https://github.com/JBoogieman/layer8/releases), alongside eight more (an executive summary, client health, software updates, application deployments, installed software, users and devices, BitLocker and TPM, and a one-page device view), all built on ConfigMgr's role-based access. Same report names, same answers: installing Layer8's reports replaces these in your Layer8 folder. The boot and crash collector moved too (`Reports\Collector`); devices already running it need nothing new. This repo stays as it is for reference and gets no more changes. Questions go to [Layer8's Discussions](https://github.com/JBoogieman/layer8/discussions/categories/q-a).
+
 ![Hardware lifecycle report: which models are going quiet, and what replaced them](docs/images/hardware-lifecycle.png)
 
 Seven reports, one script to install them: see [Install](#install).
